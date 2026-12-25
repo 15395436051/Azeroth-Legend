@@ -54,7 +54,9 @@ Azeroth-Legend/
 │   ├── Converted/
 │   ├── Animation/
 │   └── Reports/
-└── Docs/GODOT_POC01/
+└── Docs/
+    ├── GODOT_POC01/
+    └── GODOT_RENDERING/
 ```
 
 如仓库已有同名目录或规范，先检查并兼容，不要覆盖已有文件。
@@ -109,6 +111,10 @@ Azeroth-Legend/
 - [TASK-03 骨骼与动作重定向](TASK-03-SKELETON-RETARGETING.md)
 - [TASK-04 Godot 动画系统](TASK-04-ANIMATION-SYSTEM.md)
 - [验收清单](ACCEPTANCE.md)
+- [Godot 渲染配置与画质升级方案](../GODOT_RENDERING/RENDERING_PLAN.md)
+- [渲染测试 Codex 任务](../GODOT_RENDERING/CODEX_TASKS.md)
+- [渲染管线示意图](../GODOT_RENDERING/graphics-pipeline.svg)
+- [画质档位示意图](../GODOT_RENDERING/quality-tiers.svg)
 
 ## 9. 官方技术参考
 
