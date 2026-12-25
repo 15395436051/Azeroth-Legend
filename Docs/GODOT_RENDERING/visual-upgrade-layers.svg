@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+<title id="title">Azeroth-Legend visual upgrade layers</title>
+<desc id="desc">Original concept diagram showing four layers of visual modernization while retaining Warcraft classic art direction: original assets, material response, lighting and atmosphere, and combat effects.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a2b"/><stop offset="1" stop-color="#263b53"/></linearGradient>
+ <linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#527da5"/><stop offset="1" stop-color="#6ba997"/></linearGradient>
+ <style>
+ .title{font:700 34px Arial,sans-serif;fill:#f4f7fb}.sub{font:18px Arial,sans-serif;fill:#bfcedd}
+ .head{font:700 22px Arial,sans-serif;fill:#fff}.txt{font:17px Arial,sans-serif;fill:#dbe5ee}.note{font:14px Arial,sans-serif;fill:#aebdca}
+ .panel{fill:#20344a;stroke:#6687a4;stroke-width:2}
+ </style>
+</defs>
+<rect width="1440" height="900" rx="30" fill="url(#bg)"/>
+<text x="70" y="78" class="title">Azeroth-Legend · Visual Upgrade Layers</text>
+<text x="70" y="115" class="sub">Keep the Warcraft silhouette and color identity; modernize how the world is lit, shaded and animated.</text>
+<g transform="translate(65 175)">
+ <rect class="panel" width="310" height="530" rx="22"/>
+ <rect x="0" y="0" width="310" height="12" rx="6" fill="#6c9bc2"/>
+ <text x="28" y="62" class="head">01 · Original identity</text>
+ <circle cx="155" cy="190" r="92" fill="#344d62" stroke="#9bb8cb" stroke-width="3"/>
+ <path d="M155 111 L125 148 L132 217 L155 245 L178 217 L185 148 Z" fill="#b5c2c8" stroke="#e0e7e9" stroke-width="3"/>
+ <path d="M125 151 L91 180 L106 250 L145 230 L155 245 L165 230 L204 250 L219 180 L185 151 L177 194 L133 194 Z" fill="#8d4b45" stroke="#d6b6a1" stroke-width="3"/>
+ <text x="28" y="340" class="txt">• Preserve model silhouette</text>
+ <text x="28" y="382" class="txt">• Preserve armor design</text>
+ <text x="28" y="424" class="txt">• Preserve painted palette</text>
+ <text x="28" y="486" class="note">Source assets remain read-only.</text>
+</g>
+<g transform="translate(415 175)">
+ <rect class="panel" width="310" height="530" rx="22"/>
+ <rect x="0" y="0" width="310" height="12" rx="6" fill="#79b6a4"/>
+ <text x="28" y="62" class="head">02 · Material response</text>
+ <rect x="35" y="130" width="240" height="66" rx="12" fill="#8e9ba4"/>
+ <rect x="35" y="215" width="240" height="66" rx="12" fill="#80664f"/>
+ <rect x="35" y="300" width="240" height="66" rx="12" fill="#9d8c79"/>
+ <path d="M48 143 H255" stroke="#eef3f5" stroke-width="6" opacity=".45"/>
+ <path d="M48 228 H255" stroke="#d5b99c" stroke-width="4" opacity=".3"/>
+ <text x="28" y="420" class="txt">• Metal / leather / cloth</text>
+ <text x="28" y="462" class="txt">• Controlled roughness</text>
+ <text x="28" y="504" class="note">No blanket glossy PBR conversion.</text>
+</g>
+<g transform="translate(765 175)">
+ <rect class="panel" width="310" height="530" rx="22"/>
+ <rect x="0" y="0" width="310" height="12" rx="6" fill="#d4ad6e"/>
+ <text x="28" y="62" class="head">03 · Light &amp; atmosphere</text>
+ <rect x="28" y="120" width="254" height="220" rx="14" fill="#496b75"/>
+ <circle cx="220" cy="165" r="34" fill="#f5d89a"/>
+ <path d="M28 290 L100 210 L145 265 L196 190 L282 290 Z" fill="#365449"/>
+ <path d="M28 300 L95 260 L145 290 L220 235 L282 300 Z" fill="#263f3c"/>
+ <path d="M220 195 L120 340 M220 195 L185 340 M220 195 L270 340" stroke="#f7dfa5" stroke-width="12" opacity=".15"/>
+ <text x="28" y="400" class="txt">• Sunlight and soft shadows</text>
+ <text x="28" y="442" class="txt">• Fog, sky and water</text>
+ <text x="28" y="484" class="note">Use per-map art direction.</text>
+</g>
+<g transform="translate(1115 175)">
+ <rect class="panel" width="260" height="530" rx="22"/>
+ <rect x="0" y="0" width="260" height="12" rx="6" fill="#a78bd1"/>
+ <text x="25" y="62" class="head">04 · Combat VFX</text>
+ <circle cx="130" cy="220" r="78" fill="#385a78" stroke="#7eb7dc" stroke-width="3"/>
+ <path d="M130 125 L145 195 L205 220 L145 245 L130 315 L115 245 L55 220 L115 195 Z" fill="#9de2f0" opacity=".8"/>
+ <path d="M65 145 L95 185 M190 140 L165 185 M75 295 L105 255 M195 295 L160 255" stroke="#e4c7ff" stroke-width="8" stroke-linecap="round"/>
+ <text x="25" y="400" class="txt">• Fire / frost / lightning</text>
+ <text x="25" y="442" class="txt">• Weapon trails / hit FX</text>
+ <text x="25" y="484" class="note">Budget effects in large fights.</text>
+</g>
+<rect x="65" y="755" width="1310" height="82" rx="18" fill="url(#a)" opacity=".2"/>
+<text x="95" y="790" class="head">Target result</text>
+<text x="95" y="820" class="txt">A modern-feeling presentation that still reads immediately as classic Warcraft — not a wholesale art-style replacement.</text>
+<text x="70" y="870" class="note">Original project-made conceptual diagram · Not a game screenshot · Not a production asset.</text>
+</svg>
