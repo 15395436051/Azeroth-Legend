@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" role="img" aria-labelledby="title desc">
+<title id="title">Azeroth-Legend Godot rendering pipeline</title>
+<desc id="desc">A project-made diagram showing source assets, asset audit and conversion, Godot scene assembly, rendering and post-processing, and quality management and profiling.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101b2d"/><stop offset="1" stop-color="#1e3150"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#263d5b"/><stop offset="1" stop-color="#1a2b43"/></linearGradient>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#9bc6ff"/></marker>
+  <style>
+    .h{font:700 32px Arial,sans-serif;fill:#f4f7ff}.sub{font:18px Arial,sans-serif;fill:#c6d5e8}
+    .t{font:700 21px Arial,sans-serif;fill:#fff}.b{font:16px Arial,sans-serif;fill:#d4e1f2}
+    .small{font:14px Arial,sans-serif;fill:#aebfd4}.box{fill:url(#panel);stroke:#6585ad;stroke-width:2}
+    .arr{stroke:#9bc6ff;stroke-width:4;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1400" height="820" rx="28" fill="url(#bg)"/>
+<text x="70" y="72" class="h">Azeroth-Legend · Godot Rendering Pipeline</text>
+<text x="70" y="108" class="sub">Classic art direction · modern lighting and effects · scalable MMORPG performance</text>
+<g transform="translate(60 190)">
+  <rect class="box" width="220" height="220" rx="18"/>
+  <text x="22" y="44" class="t">01 · Source assets</text>
+  <text x="22" y="86" class="b">Character / gear</text><text x="22" y="116" class="b">Maps / creatures</text><text x="22" y="146" class="b">Textures / animation</text>
+  <text x="22" y="190" class="small">Original files stay read-only</text>
+</g>
+<path class="arr" d="M285 300 H330"/>
+<g transform="translate(340 190)">
+  <rect class="box" width="220" height="220" rx="18"/>
+  <text x="22" y="44" class="t">02 · Asset pipeline</text>
+  <text x="22" y="86" class="b">Format audit</text><text x="22" y="116" class="b">Blender inspection</text><text x="22" y="146" class="b">Skeleton / material</text>
+  <text x="22" y="190" class="small">Validated GLB / glTF</text>
+</g>
+<path class="arr" d="M565 300 H610"/>
+<g transform="translate(620 190)">
+  <rect class="box" width="220" height="220" rx="18"/>
+  <text x="22" y="44" class="t">03 · Godot scene</text>
+  <text x="22" y="86" class="b">World / terrain</text><text x="22" y="116" class="b">CharacterBody3D</text><text x="22" y="146" class="b">AnimationTree</text>
+  <text x="22" y="190" class="small">Forward+ · Vulkan</text>
+</g>
+<path class="arr" d="M845 300 H890"/>
+<g transform="translate(900 190)">
+  <rect class="box" width="220" height="220" rx="18"/>
+  <text x="22" y="44" class="t">04 · Visual effects</text>
+  <text x="22" y="86" class="b">Sun / shadows</text><text x="22" y="116" class="b">AO / fog / reflections</text><text x="22" y="146" class="b">Particles / glow</text>
+  <text x="22" y="190" class="small">Style-preserving PBR</text>
+</g>
+<path class="arr" d="M1125 300 H1170"/>
+<g transform="translate(1180 190)">
+  <rect class="box" width="170" height="220" rx="18"/>
+  <text x="18" y="44" class="t">05 · Quality</text>
+  <text x="18" y="86" class="b">Medium</text><text x="18" y="116" class="b">High</text><text x="18" y="146" class="b">Ultra</text>
+  <text x="18" y="190" class="small">Profile & tune</text>
+</g>
+<rect x="90" y="500" width="1220" height="220" rx="20" fill="#15263c" stroke="#52749d" stroke-width="2"/>
+<text x="125" y="548" class="t">Performance feedback loop</text>
+<g class="b">
+<text x="125" y="596">CPU / GPU frame time</text><text x="390" y="596">FPS / 1% low</text><text x="650" y="596">Draw calls / visible objects</text><text x="1000" y="596">RAM / VRAM</text>
+</g>
+<path d="M1220 430 V470 H700 V490" class="arr"/>
+<text x="125" y="660" class="small">Use profiling results to tune shadows, LOD, animation frequency, particle budgets and map streaming.</text>
+<text x="125" y="690" class="small">This is a project architecture diagram, not an in-game screenshot or a measured benchmark.</text>
+</svg>
