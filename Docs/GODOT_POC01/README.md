@@ -115,6 +115,8 @@ Azeroth-Legend/
 - [渲染测试 Codex 任务](../GODOT_RENDERING/CODEX_TASKS.md)
 - [渲染管线示意图](../GODOT_RENDERING/graphics-pipeline.svg)
 - [画质档位示意图](../GODOT_RENDERING/quality-tiers.svg)
+- [视觉升级层次示意图](../GODOT_RENDERING/visual-upgrade-layers.svg)
+- [RTX 3080 / 4080 性能测试矩阵](../GODOT_RENDERING/rtx-benchmark-matrix.svg)
 
 ## 9. 官方技术参考
 
