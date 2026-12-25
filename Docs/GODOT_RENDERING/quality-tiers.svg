@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<title id="title">Azeroth-Legend graphics quality tiers</title>
+<desc id="desc">Comparison of Medium, High and Ultra graphics presets. All values are initial tuning intentions to be validated through profiling.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101b2d"/><stop offset="1" stop-color="#243c5d"/></linearGradient>
+<style>
+.h{font:700 32px Arial,sans-serif;fill:#f5f7ff}.s{font:17px Arial,sans-serif;fill:#c5d4e7}
+.th{font:700 24px Arial,sans-serif;fill:#fff}.tx{font:16px Arial,sans-serif;fill:#dce7f5}.muted{font:14px Arial,sans-serif;fill:#aebfd4}
+</style>
+</defs>
+<rect width="1200" height="700" rx="28" fill="url(#bg)"/>
+<text x="60" y="65" class="h">Azeroth-Legend · Graphics Presets</text>
+<text x="60" y="100" class="s">Preserve classic fantasy art direction; scale visual cost to scene load and hardware.</text>
+<g transform="translate(55 155)">
+<rect width="345" height="430" rx="22" fill="#1b304b" stroke="#6585ad" stroke-width="2"/>
+<text x="28" y="55" class="th">MEDIUM</text><text x="28" y="91" class="s">Performance-focused</text>
+<g class="tx"><text x="28" y="155">• Main light shadows: Low</text><text x="28" y="200">• SSAO: Low / Off</text><text x="28" y="245">• SSR: Off / Low</text><text x="28" y="290">• Volumetric fog: Off by default</text><text x="28" y="335">• Particles: 60–75% of High</text><text x="28" y="380">• Reduced distant animation</text></g>
+</g>
+<g transform="translate(427 155)">
+<rect width="345" height="430" rx="22" fill="#24466a" stroke="#8db8e6" stroke-width="3"/>
+<text x="28" y="55" class="th">HIGH · DEFAULT</text><text x="28" y="91" class="s">Balanced visual quality</text>
+<g class="tx"><text x="28" y="155">• Main light shadows: Medium–High</text><text x="28" y="200">• SSAO: Medium</text><text x="28" y="245">• SSR: Low–Medium, selective</text><text x="28" y="290">• Volumetric fog: Selective</text><text x="28" y="335">• Particles: Standard budget</text><text x="28" y="380">• 1440p primary test target</text></g>
+</g>
+<g transform="translate(799 155)">
+<rect width="345" height="430" rx="22" fill="#302e52" stroke="#a99bd8" stroke-width="2"/>
+<text x="28" y="55" class="th">ULTRA</text><text x="28" y="91" class="s">High-end / showcase</text>
+<g class="tx"><text x="28" y="155">• Higher shadow quality</text><text x="28" y="200">• SSAO: High</text><text x="28" y="245">• SSR: Medium–High</text><text x="28" y="290">• Higher fog quality</text><text x="28" y="335">• Increased particle density</text><text x="28" y="380">• Higher render scale / view range</text></g>
+</g>
+<text x="60" y="635" class="muted">Initial design presets only. Validate on real scenes and record GPU/CPU frame time, FPS and 1% low.</text>
+</svg>

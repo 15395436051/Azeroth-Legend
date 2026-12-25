@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="780" viewBox="0 0 1440 780" role="img" aria-labelledby="title desc">
+<title id="title">Azeroth-Legend RTX benchmark matrix</title>
+<desc id="desc">Original benchmark planning diagram for RTX 3080 and RTX 4080, comparing 1440p Medium, High and Ultra and character-load test cases.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111c2d"/><stop offset="1" stop-color="#263a52"/></linearGradient>
+ <style>
+ .h{font:700 34px Arial,sans-serif;fill:#f4f7fb}.s{font:18px Arial,sans-serif;fill:#bdcbd9}
+ .th{font:700 21px Arial,sans-serif;fill:#fff}.tx{font:17px Arial,sans-serif;fill:#d9e4ee}.sm{font:14px Arial,sans-serif;fill:#aebdca}
+ </style>
+</defs>
+<rect width="1440" height="780" rx="28" fill="url(#bg)"/>
+<text x="70" y="76" class="h">Azeroth-Legend · GPU Benchmark Matrix</text>
+<text x="70" y="113" class="s">Shared 1440p baseline for RTX 3080 / RTX 4080 · Measure before tuning</text>
+<rect x="65" y="165" width="1310" height="440" rx="20" fill="#1b2e43" stroke="#5e7d9a" stroke-width="2"/>
+<text x="105" y="220" class="th">GPU</text><text x="405" y="220" class="th">Medium</text><text x="705" y="220" class="th">High · Default</text><text x="1025" y="220" class="th">Ultra</text>
+<path d="M95 245 H1340 M95 360 H1340 M95 475 H1340" stroke="#49647e" stroke-width="2"/>
+<text x="105" y="310" class="tx">RTX 3080</text><text x="405" y="290" class="tx">Shadow 2048</text><text x="405" y="322" class="sm">SSAO low · SSR off/low</text>
+<text x="705" y="290" class="tx">Shadow 2048 → 4096 A/B</text><text x="705" y="322" class="sm">SSAO medium · selective fog</text>
+<text x="1025" y="290" class="tx">Raise one effect at a time</text><text x="1025" y="322" class="sm">Track GPU time and VRAM</text>
+<text x="105" y="425" class="tx">RTX 4080</text><text x="405" y="405" class="tx">Same baseline</text><text x="405" y="437" class="sm">Compare power/performance</text>
+<text x="705" y="405" class="tx">Shadow 2048 / 4096 A/B</text><text x="705" y="437" class="sm">SSAO medium · selective fog</text>
+<text x="1025" y="405" class="tx">Higher effects after profiling</text><text x="1025" y="437" class="sm">Do not raise every setting</text>
+<text x="105" y="540" class="th">Load tests</text>
+<text x="405" y="540" class="tx">1 character</text><text x="610" y="540" class="tx">20 characters</text><text x="825" y="540" class="tx">50 characters</text><text x="1040" y="540" class="tx">100 characters</text>
+<rect x="65" y="635" width="1310" height="88" rx="18" fill="#527fa2" opacity=".2"/>
+<text x="95" y="672" class="th">Always record</text>
+<text x="95" y="704" class="tx">Average FPS · 1% low · CPU/GPU frame time · VRAM/RAM · Draw Calls · Godot version · driver · resolution</text>
+<text x="70" y="755" class="sm">Planning diagram only. No FPS result is implied; all targets require a real benchmark capture.</text>
+</svg>
